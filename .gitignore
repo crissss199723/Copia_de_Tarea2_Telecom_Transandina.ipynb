@@ -1,0 +1,14 @@
+# Secretos y credenciales: nunca se suben al repositorio
+.env
+*.key
+*.pem
+
+# Salidas generadas en cada ejecución
+respaldos/
+*.log
+
+# Entorno Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
